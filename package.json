@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@babel/parser": "8.1.2",
-    "@playwright/test": "1.62.1",
+    "@playwright/test": "1.66.1",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/exec": "^7.1.0",
